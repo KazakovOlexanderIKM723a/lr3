@@ -66,7 +66,6 @@ void start_ulp_hardcoded() {
 }
 
 void app_main(void) {
-    printf("--- NUCLEAR MANUAL START ---\n");
 
     start_ulp_hardcoded();
 
